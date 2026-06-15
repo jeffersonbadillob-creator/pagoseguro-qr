@@ -1,0 +1,1 @@
+# pagoseguro-qr
